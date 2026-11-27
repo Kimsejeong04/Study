@@ -164,7 +164,7 @@ Flex의 속성은
 
 <br><hr><br>
 
-### 수식축 방향 정렬 (align-items)
+### 수직축 방향 정렬 (align-items)
 ```css
 .container {
 	align-items: stretch;
@@ -307,9 +307,6 @@ flex-basis의 값보다 작아질 수 있는지 결정하는 속성.<br>
 .item:nth-child(1) {
 	flex-shrink: 0; /* 기본값은 1 */
 	width: 100px;
-}
-.item:nth-child(2) {
-	flex-grow: 1;
 }
 ```
 
